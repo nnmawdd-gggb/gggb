@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منظمة يحيى سامي للبرمجة</title>
+
+<style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        background: #071a3d;
+        color: black;
+    }
+
+    .box {
+        width: 85%;
+        max-width: 550px;
+        padding: 40px 25px;
+        text-align: center;
+        background: #0b2554;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+        color: black;
+    }
+
+    p {
+        font-size: 19px;
+        line-height: 1.8;
+        color: black;
+    }
+
+    button {
+        padding: 13px 25px;
+        border: none;
+        border-radius: 12px;
+        background: white;
+        color: black;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    #more {
+        display: none;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>مرحبًا بكم في منظمة يحيى سامي للبرمجة</h1>
+
+    <p>
+        أهلًا وسهلًا بكم! 👋<br>
+        هنا تبدأ رحلتك في عالم البرمجة وتطوير المهارات.
+    </p>
+
+    <button onclick="showMore()">اقرأ أكثر</button>
+
+    <div id="more">
+        <p>
+            إذا تبي تصير زيّي في البرمجة،<br>
+            دق سناب علي 😎
+        </p>
+    </div>
+
+</div>
+
+<script>
+function showMore() {
+    document.getElementById("more").style.display = "block";
+}
+</script>
+
+</body>
+</html>
